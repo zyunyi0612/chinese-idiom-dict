@@ -16954,3 +16954,20 @@ To preview locally:
 [2026-12-04 03:18:06] Site regenerated
 [2026-12-04 03:18:06] Pushing to GitHub...
 [2026-12-04 03:18:06] Pushing to GitHub...
+[main 01b01b6] Auto-update: 2026-12-04 03:18 - regenerate idioms
+ 3 files changed, 10201 insertions(+), 10132 deletions(-)
+
+To https://github.com/zyunyi0612/chinese-idiom-dict.git
+   4425ed4..01b01b6  main -> main
+
+Push OK (attempt 1)
+[2026-12-04 03:18:10] Push OK
+[2026-12-04 03:18:10] Push OK
+[2026-12-04 03:18:10] Pinging IndexNow...
+[2026-12-04 03:18:10] Pinging IndexNow...
+IndexNow OK: HTTP 200, 10 URLs
+[2026-12-04 03:18:11] IndexNow OK
+[2026-12-04 03:18:11] IndexNow OK
+[2026-12-04 03:18:11] === Daily cron done ===
+[2026-12-04 03:18:11] === Daily cron done ===
+[2026-12-04 12:00:01] === Catch-up push start (256 unpushed commits) ===
