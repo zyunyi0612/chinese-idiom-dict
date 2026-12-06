@@ -17155,3 +17155,12 @@ IndexNow OK: HTTP 200, 10 URLs
 [2026-12-06 03:18:17] === Daily cron done ===
 [2026-12-06 03:18:17] === Daily cron done ===
 [2026-12-06 12:00:01] === Catch-up push start (262 unpushed commits) ===
+[main 8d63818] Auto-update: 2026-12-06 12:00 - regenerate idioms
+ 1 file changed, 17 insertions(+)
+
+To https://github.com/zyunyi0612/chinese-idiom-dict.git
+   63aea9b..8d63818  main -> main
+
+Push OK (attempt 1)
+[2026-12-06 12:00:05] === Catch-up push done ===
+[2026-12-06 20:00:01] === Catch-up push start (263 unpushed commits) ===
