@@ -17532,3 +17532,69 @@ To https://github.com/zyunyi0612/chinese-idiom-dict.git
 Push OK (attempt 1)
 [2026-12-10 12:00:03] === Catch-up push done ===
 [2026-12-10 20:00:00] === Catch-up push start (275 unpushed commits) ===
+[main 1e0faee] Auto-update: 2026-12-10 20:00 - regenerate idioms
+ 1 file changed, 9 insertions(+)
+
+To https://github.com/zyunyi0612/chinese-idiom-dict.git
+   10f8bf3..1e0faee  main -> main
+
+Push OK (attempt 1)
+[2026-12-10 20:00:03] === Catch-up push done ===
+[2026-12-11 03:15:00] === Daily cron start ===
+[2026-12-11 03:15:00] === Daily cron start ===
+[2026-12-11 03:15:00] Generating 10 new idioms...
+[2026-12-11 03:15:00] Generating 10 new idioms...
+Existing: 5063 idioms
+Whitelist: 30894 total
+Candidates available: 24438 (4-char, not yet generated)
+Generating 10 new idioms...
+
+[1/10] -> 励志竭精 (lì zhì jié jīng)
+    FAIL
+[2/10] -> 蔽明塞聪 (bì míng sè cōng)
+    FAIL
+[3/10] -> 情深义重 (qíng shēn yì zhòng)
+    FAIL
+[4/10] -> 少安无躁 (shǎo ān wú zào)
+    FAIL
+[5/10] -> 心急如焚 (xīn jí rú fén)
+    FAIL
+[6/10] -> 丰肌弱骨 (fēng jī ruò gǔ)
+    FAIL
+[7/10] -> 蒙头转向 (mēng tóu zhuàn xiàng)
+    FAIL
+[8/10] -> 多故之秋 (duō gù zhī qiū)
+    FAIL
+[9/10] -> 法轮常转 (fǎ lún cháng zhuàn)
+    FAIL
+[10/10] -> 入土为安 (rù tú wéi ān)
+    FAIL
+
+No new idioms generated. Exiting.
+[2026-12-11 03:18:56] Generation FAILED - continuing with existing data
+[2026-12-11 03:18:56] Generation FAILED - continuing with existing data
+[2026-12-11 03:18:56] Regenerating site...
+[2026-12-11 03:18:56] Regenerating site...
+Loading data...
+  → 5063 idioms loaded
+Loading templates...
+Generating idiom pages...
+  → 5063 idiom pages generated
+Generating index page...
+Generating categories page...
+Copying about page...
+Generating sitemap.xml...
+Generating robots.txt...
+
+==================================================
+✓ Done! 5063 idiom pages + index + categories + about + sitemap
+  Output: /Users/zhangyunyi/projects/idiom-dict/docs
+==================================================
+
+To preview locally:
+  cd /Users/zhangyunyi/projects/idiom-dict/docs && python3 -m http.server 8000
+  then open http://localhost:8000
+[2026-12-11 03:19:09] Site regenerated
+[2026-12-11 03:19:09] Site regenerated
+[2026-12-11 03:19:09] Pushing to GitHub...
+[2026-12-11 03:19:09] Pushing to GitHub...
