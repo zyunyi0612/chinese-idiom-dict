@@ -17598,3 +17598,20 @@ To preview locally:
 [2026-12-11 03:19:09] Site regenerated
 [2026-12-11 03:19:09] Pushing to GitHub...
 [2026-12-11 03:19:09] Pushing to GitHub...
+[main 9c813b1] Auto-update: 2026-12-11 03:19 - regenerate idioms
+ 3 files changed, 10198 insertions(+), 10132 deletions(-)
+
+To https://github.com/zyunyi0612/chinese-idiom-dict.git
+   1e0faee..9c813b1  main -> main
+
+Push OK (attempt 1)
+[2026-12-11 03:19:15] Push OK
+[2026-12-11 03:19:15] Push OK
+[2026-12-11 03:19:15] Pinging IndexNow...
+[2026-12-11 03:19:15] Pinging IndexNow...
+IndexNow ERROR: Remote end closed connection without response
+[2026-12-11 03:19:18] IndexNow FAILED (non-fatal)
+[2026-12-11 03:19:18] IndexNow FAILED (non-fatal)
+[2026-12-11 03:19:18] === Daily cron done ===
+[2026-12-11 03:19:18] === Daily cron done ===
+[2026-12-11 12:00:01] === Catch-up push start (277 unpushed commits) ===
