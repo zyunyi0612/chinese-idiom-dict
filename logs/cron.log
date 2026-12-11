@@ -17615,3 +17615,12 @@ IndexNow ERROR: Remote end closed connection without response
 [2026-12-11 03:19:18] === Daily cron done ===
 [2026-12-11 03:19:18] === Daily cron done ===
 [2026-12-11 12:00:01] === Catch-up push start (277 unpushed commits) ===
+[main 3570bbb] Auto-update: 2026-12-11 12:00 - regenerate idioms
+ 1 file changed, 17 insertions(+)
+
+To https://github.com/zyunyi0612/chinese-idiom-dict.git
+   9c813b1..3570bbb  main -> main
+
+Push OK (attempt 1)
+[2026-12-11 12:00:06] === Catch-up push done ===
+[2026-12-11 20:00:01] === Catch-up push start (278 unpushed commits) ===
