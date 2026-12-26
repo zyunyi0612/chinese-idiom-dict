@@ -19007,3 +19007,72 @@ To https://github.com/zyunyi0612/chinese-idiom-dict.git
 Push OK (attempt 1)
 [2026-12-26 12:00:03] === Catch-up push done ===
 [2026-12-26 20:00:01] === Catch-up push start (323 unpushed commits) ===
+[main 326159c] Auto-update: 2026-12-26 20:00 - regenerate idioms
+ 1 file changed, 9 insertions(+)
+
+fatal: unable to access 'https://github.com/zyunyi0612/chinese-idiom-dict.git/': LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to github.com:443 
+
+Attempt 1 failed, waiting 20s before retry...
+To https://github.com/zyunyi0612/chinese-idiom-dict.git
+   302c03b..326159c  main -> main
+
+Push OK (attempt 2)
+[2026-12-26 20:00:28] === Catch-up push done ===
+[2026-12-27 03:15:00] === Daily cron start ===
+[2026-12-27 03:15:00] === Daily cron start ===
+[2026-12-27 03:15:00] Generating 10 new idioms...
+[2026-12-27 03:15:00] Generating 10 new idioms...
+Existing: 5063 idioms
+Whitelist: 30894 total
+Candidates available: 24438 (4-char, not yet generated)
+Generating 10 new idioms...
+
+[1/10] -> 冲锋陷坚 (chōng fēng xiàn jiān)
+    FAIL
+[2/10] -> 餵糟歠漓 (bǔ zāo huài lí)
+    FAIL
+[3/10] -> 耳根清净 (ěr gēn qīng jìng)
+    FAIL
+[4/10] -> 投戈讲艺 (tóu gē jiǎng yì)
+    FAIL
+[5/10] -> 新昏宴尔 (xīn hūn yàn ěr)
+    FAIL
+[6/10] -> 穷猿奔林 (qióng yuán bēn lín)
+    FAIL
+[7/10] -> 眠霜卧雪 (mián shuāng wò xuě)
+    FAIL
+[8/10] -> 长幼有叙 (zhǎng yòu yǒu xù)
+    FAIL
+[9/10] -> 吐故纳新 (tǔ gù nà xīn)
+    FAIL
+[10/10] -> 革邪反正 (gé xié fǎn zhèng)
+    FAIL
+
+No new idioms generated. Exiting.
+[2026-12-27 03:16:16] Generation FAILED - continuing with existing data
+[2026-12-27 03:16:16] Generation FAILED - continuing with existing data
+[2026-12-27 03:16:16] Regenerating site...
+[2026-12-27 03:16:16] Regenerating site...
+Loading data...
+  → 5063 idioms loaded
+Loading templates...
+Generating idiom pages...
+  → 5063 idiom pages generated
+Generating index page...
+Generating categories page...
+Copying about page...
+Generating sitemap.xml...
+Generating robots.txt...
+
+==================================================
+✓ Done! 5063 idiom pages + index + categories + about + sitemap
+  Output: /Users/zhangyunyi/projects/idiom-dict/docs
+==================================================
+
+To preview locally:
+  cd /Users/zhangyunyi/projects/idiom-dict/docs && python3 -m http.server 8000
+  then open http://localhost:8000
+[2026-12-27 03:16:30] Site regenerated
+[2026-12-27 03:16:30] Site regenerated
+[2026-12-27 03:16:30] Pushing to GitHub...
+[2026-12-27 03:16:30] Pushing to GitHub...
